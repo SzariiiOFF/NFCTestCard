@@ -1,9 +1,9 @@
 # First NFC Card
 
-It's my first time doing anything with NFC that is why it is just a generic NFC Card.
+It's my first time doing anything with NFC. This pcb card exposes all pads and adds a solder bridge that can bridge VCC and VOUT for diffrent configurations.
 
 JLCPCB fabrication costs: <br>
-$4 for plain pcb without assembly. <br>
+€3.74 for plain pcb without assembly. <br>
 $17.54 for fully assembled PCB <br>
 
 
