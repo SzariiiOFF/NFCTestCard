@@ -12,6 +12,3 @@ $17.54 for fully assembled PCB <br>
 
 Board Schematic:
 ![Schematic](Schematic.png)
-
-PCB:
-![PCB](PCB.png)
