@@ -4,7 +4,7 @@ It's my first time doing anything with NFC. This pcb card exposes all pads and a
 
 JLCPCB fabrication costs: <br>
 €3.74 for plain pcb without assembly. <br>
-$17.54 for fully assembled PCB <br>
+€59.02 for fully assembled PCB <br>
 
 
 3D Board View:
