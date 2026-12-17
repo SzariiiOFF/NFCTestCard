@@ -1,6 +1,11 @@
 # First NFC Card
 
-It can be programed
+It's my first time doing anything with NFC that is why it is just a generic NFC Card.\
+
+JLCPCB fabrication costs:
+$4 for plain pcb without assembly.
+$17.54 for fully assembled PCB
+
 
 3D Board View:
 ![3D view of the board](3DView.png)
