@@ -493,7 +493,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "NFC-business-card-PCB.kicad_pro",
+    "filename": "NFCCard.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -672,18 +672,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "NFC-business-card-PCB.kicad_sch",
-        "name": "NFC-business-card-PCB",
+        "filename": "NFCCard.kicad_sch",
+        "name": "NFCCard",
         "uuid": "b1c6c8a2-f513-4677-a6ca-1bd5c93dad10"
       }
     ],
-    "used_designators": "AE1,C1-2,D1,R1,U1",
+    "used_designators": "AE1,C1-2,D1,J1-3,R1-2,U1",
     "variants": []
   },
   "sheets": [
     [
       "b1c6c8a2-f513-4677-a6ca-1bd5c93dad10",
-      "NFC-business-card-PCB"
+      "NFCCard"
     ]
   ],
   "text_variables": {},
