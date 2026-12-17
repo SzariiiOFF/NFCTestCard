@@ -1,4 +1,4 @@
-### NFC Test Card
+# NFC Test Card
 
 It's my first time doing anything with NFC. This pcb card exposes all pads and adds a solder bridge that can bridge VCC and VOUT for diffrent configurations.
 
